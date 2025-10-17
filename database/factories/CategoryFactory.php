@@ -17,8 +17,10 @@ class CategoryFactory extends Factory
      */
     public function definition(): array
     {
+        $faker = \Faker\Factory::create();
+
         return [
-            "name" => $this->faker->name(),
+            "name" => $faker->name(),
         ];
     }
 }

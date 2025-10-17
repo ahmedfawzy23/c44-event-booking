@@ -16,10 +16,11 @@ class BookingFactory extends Factory
      */
     public function definition(): array
     {
+        $faker = \Faker\Factory::create();
         return [
-            "user_id" => $this->faker->numberBetween(1, 20),
-            "event_id" => $this->faker->numberBetween(1, 20),
-            "status" => $this->faker->randomElement(['pending', 'confirmed', 'cancelled'])
+            "user_id" => $faker->numberBetween(1, 20),
+            "event_id" => $faker->numberBetween(1, 20),
+            "status" => $faker->randomElement(['pending', 'confirmed', 'cancelled'])
         ];
     }
 }

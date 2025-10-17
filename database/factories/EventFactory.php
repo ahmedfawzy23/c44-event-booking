@@ -16,13 +16,15 @@ class EventFactory extends Factory
      */
     public function definition(): array
     {
+                $faker = \Faker\Factory::create();
+
         return [
-            "title" => $this->faker->name(),
-            "description" => $this->faker->text(),
-            "location" => $this->faker->address(),
-            "date" => $this->faker->date(),
-            "available_seats" => $this->faker->randomNumber(),
-            "category_id" => $this->faker->numberBetween(1, 20)
+            "title" => $faker->name(),
+            "description" => $faker->text(),
+            "location" => $faker->address(),
+            "date" => $faker->date(),
+            "available_seats" => $faker->randomNumber(),
+            "category_id" => $faker->numberBetween(1, 20)
         ];
     }
 }
